@@ -1,1 +1,1 @@
-Welcome to the SS-InventoryGUILibrary wiki! [Introduction](https://github.com/SteveTheEngineer/SS-InventoryGUILibrary/wiki/Introduction)
+Welcome to the SS-InventoryGUILibrary wiki! [Click here to go to the introduction page](https://github.com/SteveTheEngineer/SS-InventoryGUILibrary/wiki/Introduction)
