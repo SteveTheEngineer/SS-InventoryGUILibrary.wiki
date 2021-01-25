@@ -18,7 +18,7 @@ public class MyGUI extends Widget {
     }
 }
 ```
-And now we've created our basic GUI. If we open it for a player using `GUIManager#open(Player, Widget)`, the player will see a 9x1 empty inventory, but the title of it will be "MyGUI". But what if we want to have our own title, and not the class name? In this case, we'll also have to override createInventory. This is needed only if your Widget is intended to be used as a GUI:
+And now we've created our basic GUI. If we open it for a player using `GUIManager#open(Player, Widget)`, the player will see a 9x1 empty inventory, and the title will be "MyGUI". But what if we want to have our own title, and not the class name? In this case, we'll also have to override createInventory. This is needed only if your Widget is intended to be used as a GUI:
 ```java
 @Override
 public Inventory createInventory() {
