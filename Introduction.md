@@ -132,6 +132,9 @@ public class MyGUI extends Widget {
     }
 
     @Override
+    public void render(GridInventory grid) {}
+
+    @Override
     public Inventory createInventory() {
         return Bukkit.createInventory(null, this.getWidth() * this.getHeight(), "My GUI");
     }
