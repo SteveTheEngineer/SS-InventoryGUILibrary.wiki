@@ -108,7 +108,7 @@ public void onClick(int x, int y, ClickType type, GridInventory grid) {
     }
 }
 ```
-And there we have it! Congratulations, you've learned the how to create widgets and basic GUIs
+And there we have it! Congratulations, you've now learned how to create widgets and basic GUIs
 
 # Advanced GUIs
 If you've got a complex GUI with a lot of different GUI elements, you'll have to organize them to keep everything clean. That's where widgets actually come in. In this section I will be only giving a brief explanation for what's going on. If you're a good developer, you should be capable of figuring out the rest yourself. In this example we'll be using a built-in widget, the [ButtonWidget](https://github.com/SteveTheEngineer/SS-InventoryGUILibrary/blob/master/src/main/java/me/ste/stevesseries/inventoryguilibrary/widget/builtin/ButtonWidget.java):
