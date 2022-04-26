@@ -1,3 +1,6 @@
+# !!! WARNING !!!
+**This page has not yet been updated to the latest versions of SS-GuiLibrary! The documentation below is only applicable to version 11!**
+
 # Introduction
 Welcome to the introduction of Steve's Series | Inventory GUI Library! This guide is intended for the ones who wish to use the library in their project, but don't yet know how to use it! The library is quite powerful in terms of inventory GUIs, especially since version 5 that introduced the new widget API.
 
